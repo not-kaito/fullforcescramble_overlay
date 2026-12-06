@@ -158,24 +158,12 @@ html, body {
     transform: translateX(-50%);
     text-align: center;
     z-index: 30;
-    transition: opacity 0.35s ease;
-}
-
-#stage.on-winner #branding {
-    opacity: 0;
-}
-
-.brand-sub {
-    font-family: 'Share Tech', sans-serif;
-    font-size: 13px;
-    letter-spacing: 3px;
-    opacity: 0.5;
 }
 
 .brand-main {
     font-family: 'Space Mono', monospace;
     font-weight: 700;
-    font-size: 26px;
+    font-size: 39px;
     letter-spacing: 1px;
     line-height: 1.2;
 }
@@ -184,9 +172,9 @@ html, body {
     margin-top: 2px;
     font-family: 'Space Mono', monospace;
     font-weight: 400;
-    font-size: 13px;
+    font-size: 19.5px;
     letter-spacing: 1px;
-    line-height: 18px;
+    line-height: 27px;
     text-transform: uppercase;
 }
 
